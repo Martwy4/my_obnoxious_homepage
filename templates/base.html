@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Obnoxious Home Page</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Welcome to the most obnoxious home page</h1>
+
+    <img src="https://i.etsystatic.com/36829583/r/il/840b0c/6528868183/il_794xN.6528868183_ocdd.jpg"
+         alt="dumpster"
+         width="500"
+         height="333"/>
+
+    <hr>
+
+    {% block content %}{% endblock %}
+
+</body>
+</html>

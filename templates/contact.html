@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="second">Kontakt:</h2>
+
+<ul>
+   <li>jankowalski@gmail.com</li>
+   <li>Telefon: 123456789</li>
+</ul>
+
+<form method="POST">
+    <p><label for="info">Wyślij wiadomość:</label></p>
+    <textarea id="info" name="info"
+              rows="4" cols="50"></textarea>
+    <br>
+    <input type="submit" value="Submit">
+</form>
+{% endblock %}
